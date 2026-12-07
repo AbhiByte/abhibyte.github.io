@@ -14,6 +14,11 @@ Tech-focused writing. I aim to write about an article every few weeks on somethi
 
 You can check out my substack for non-tech writing.
 
+<h2 id="education">Education</h2>
+
+**Mechatronics Engineering**<br>
+[<u>University of Waterloo</u>](https://uwaterloo.ca/) · 2021–2026
+
 <h2 id="projects">Projects</h2>
 
 [**Miniserve**](https://github.com/AbhiByte/miniserve) — A lightweight inference server.
