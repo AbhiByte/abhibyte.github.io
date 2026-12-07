@@ -3,7 +3,7 @@
 
 /* ── palette ── */
 :root {
-  color-scheme: light;
+  color-scheme: only light;
   --bg:        #fcfbf8;
   --surface:   #f4f3ee;
   --border:    #d9d8d0;
