@@ -64,46 +64,22 @@ nav {
 nav a { color: var(--muted); }
 nav a:hover { color: var(--heading); text-decoration: none; }
 
-/* ── index ── */
-.index-header {
-  padding: 3rem 0 1.5rem;
-  border-bottom: 1px solid var(--border);
-}
-.index-header h1 {
-  font-family: var(--font-mono);
-  font-size: 0.75rem;
-  color: var(--muted);
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-}
-
-.post-list { list-style: none; }
-.post-list li { border-bottom: 1px solid var(--border); }
-.post-list li a {
+/* ── homepage writing ── */
+#writing { border-bottom: 1px solid var(--border); padding-bottom: 0.35rem; }
+.prose .post-list { list-style: none; padding: 0; }
+.prose .post-list li { margin: 0; }
+.post-list a {
   display: flex;
   align-items: baseline;
-  gap: 1.5rem;
-  padding: 1rem 0;
-  color: var(--heading);
-  transition: color 0.1s;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.4rem 0;
+  line-height: 1.4;
 }
-.post-list li a:hover { color: var(--accent); text-decoration: none; }
-.post-list .date {
-  font-family: var(--font-mono);
-  font-size: 0.75rem;
-  color: var(--muted);
-  white-space: nowrap;
+.post-list time {
   flex-shrink: 0;
-}
-.post-list .title { font-size: 0.95rem; }
-.post-list .tag {
-  margin-left: auto;
-  font-family: var(--font-mono);
-  font-size: 0.68rem;
   color: var(--muted);
-  border: 1px solid var(--border);
-  padding: 0.1em 0.5em;
-  white-space: nowrap;
+  font: 0.75rem var(--font-mono);
 }
 
 /* ── article ── */
@@ -279,5 +255,4 @@ footer .site-wrap {
 @media (max-width: 540px) {
   body { font-size: 16px; }
   .prose h1 { font-size: 1.5rem; }
-  .post-list .tag { display: none; }
 }

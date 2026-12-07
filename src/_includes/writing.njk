@@ -1,0 +1,8 @@
+<section aria-labelledby="writing">
+<h2 id="writing">Writing</h2>
+<ul class="post-list">
+{% for post in collections.posts %}
+<li><a href="{{ post.url }}"><strong>{{ post.data.title | escape }}</strong><time datetime="{{ post.date | dateFormat }}">{{ post.date | monthYear }}</time></a></li>
+{% endfor %}
+</ul>
+</section>

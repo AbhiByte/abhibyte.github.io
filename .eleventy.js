@@ -17,6 +17,10 @@ module.exports = function (eleventyConfig) {
     return new Date(date).toISOString().slice(0, 10);
   });
 
+  eleventyConfig.addFilter("monthYear", (date) =>
+    date.toLocaleDateString("en-US", { month: "short", year: "numeric", timeZone: "UTC" })
+  );
+
   // strip HTML tags, estimate reading time
   eleventyConfig.addFilter("readingTime", function (content) {
     const text = content.replace(/<[^>]+>/g, " ");

@@ -15,6 +15,8 @@ Tech-focused writing. I aim to write about an article every few weeks on somethi
 
 You can check out my substack for non-tech writing.
 
+{% include "writing.njk" %}
+
 ## Elsewhere
 
 - GitHub: [github.com/abhibyte](https://github.com/abhibyte)
