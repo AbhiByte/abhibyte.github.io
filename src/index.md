@@ -8,7 +8,7 @@ title: About
 I'm a software engineer interested in infrastructure and inference.
 
 ## What I do currently
-I'm a software engineer at 8090, a Series A startup founded by Chamath Palihapitiya. I'm currently working on infrastructure supporting sandboxed agentic testing capabilities on Software Factory.
+I'm currently a Member of Technical Staff at [<u>8090.ai</u>](https://www.8090.ai/), a Series A startup founded by [<u>Chamath Palihapitiya</u>](https://en.wikipedia.org/wiki/Chamath_Palihapitiya). I'm currently working on infrastructure supporting sandboxed agentic testing capabilities on [<u>Software Factory</u>](https://tryfactory.8090.ai/).
 
 ## What you can find here
 Tech-focused writing. I aim to write about an article every few weeks on something I'm working on or find interesting.
