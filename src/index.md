@@ -14,6 +14,10 @@ Tech-focused writing. I aim to write about an article every few weeks on somethi
 
 You can check out my substack for non-tech writing.
 
+<h2 id="projects">Projects</h2>
+
+[**Miniserve**](https://github.com/AbhiByte/miniserve) — A lightweight inference server.
+
 {% include "writing.njk" %}
 
 ## Elsewhere
