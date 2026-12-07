@@ -3,14 +3,15 @@
 
 /* ── palette ── */
 :root {
-  --bg:        #0d0d0d;
-  --surface:   #111111;
-  --border:    #2a2a2a;
-  --muted:     #aaa;
-  --text:      #d8d8d8;
-  --heading:   #f2f2f2;
-  --accent:    #7fff00;
-  --code-bg:   #161616;
+  color-scheme: light;
+  --bg:        #fcfbf8;
+  --surface:   #f4f3ee;
+  --border:    #d9d8d0;
+  --muted:     #62625b;
+  --text:      #32332d;
+  --heading:   #20211d;
+  --accent:    #306328;
+  --code-bg:   #f2f2eb;
   --font-mono: "Courier New", Courier, monospace;
   --font-body: Georgia, "Times New Roman", serif;
 }
@@ -53,7 +54,6 @@ header .site-wrap {
   letter-spacing: -0.02em;
   white-space: nowrap;
 }
-.logo span { color: var(--muted); }
 nav {
   display: flex;
   gap: 1.5rem;
@@ -249,31 +249,31 @@ footer .site-wrap {
 .token.prolog,
 .token.doctype,
 .token.cdata               { color: #555; }
-.token.punctuation         { color: #888; }
+.token.punctuation         { color: #595b53; }
 .token.property,
 .token.tag,
 .token.constant,
 .token.symbol,
 .token.deleted             { color: var(--accent); }
 .token.boolean,
-.token.number              { color: #f0c674; }
+.token.number              { color: #805316; }
 .token.selector,
 .token.attr-name,
 .token.string,
 .token.char,
 .token.builtin,
-.token.inserted            { color: #b5bd68; }
+.token.inserted            { color: #405d26; }
 .token.operator,
 .token.entity,
 .token.url                 { color: var(--text); }
 .token.atrule,
 .token.attr-value,
-.token.keyword             { color: #81a2be; }
+.token.keyword             { color: #285575; }
 .token.function,
-.token.class-name          { color: #cc6666; }
+.token.class-name          { color: #8c3838; }
 .token.regex,
 .token.important,
-.token.variable            { color: #de935f; }
+.token.variable            { color: #824321; }
 
 /* ── responsive ── */
 @media (max-width: 540px) {

@@ -1,7 +1,5 @@
 module.exports = {
-  name: "abhibyte",
-  url: "https://abhinavramesh.com",
-  feedIdBase: "https://abhibyte.github.io",
+  name: "Abhinav Ramesh",
   description: "technical writing",
   author: "abhibyte",
 };
