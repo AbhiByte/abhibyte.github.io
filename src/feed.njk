@@ -8,13 +8,13 @@ eleventyExcludeFromCollections: true
   <subtitle>{{ site.description }}</subtitle>
   <link href="{{ site.url }}/feed.xml" rel="self"/>
   <link href="{{ site.url }}/"/>
-  <id>{{ site.url }}/</id>
+  <id>{{ site.feedIdBase }}/</id>
   <updated>{{ collections.posts | getNewestCollectionItemDate | dateToRfc3339 }}</updated>
   {% for post in collections.posts %}
   <entry>
     <title>{{ post.data.title | escape }}</title>
     <link href="{{ site.url }}{{ post.url }}"/>
-    <id>{{ site.url }}{{ post.url }}</id>
+    <id>{{ site.feedIdBase }}{{ post.url }}</id>
     <updated>{{ post.date | dateToRfc3339 }}</updated>
     <content type="html">{{ post.templateContent | htmlToAbsoluteUrls(site.url) | escape }}</content>
   </entry>
