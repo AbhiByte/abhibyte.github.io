@@ -55,7 +55,7 @@ header .site-wrap {
   white-space: nowrap;
 }
 /* ── homepage writing ── */
-#writing { border-bottom: 1px solid var(--border); padding-bottom: 0.35rem; }
+#projects, #writing { border-bottom: 1px solid var(--border); padding-bottom: 0.35rem; }
 .prose .post-list { list-style: none; padding: 0; }
 .prose .post-list li { margin: 0; }
 .post-list a {
