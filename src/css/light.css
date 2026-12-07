@@ -54,16 +54,6 @@ header .site-wrap {
   letter-spacing: -0.02em;
   white-space: nowrap;
 }
-nav {
-  display: flex;
-  gap: 1.5rem;
-  font-family: var(--font-mono);
-  font-size: 0.78rem;
-  color: var(--muted);
-}
-nav a { color: var(--muted); }
-nav a:hover { color: var(--heading); text-decoration: none; }
-
 /* ── homepage writing ── */
 #writing { border-bottom: 1px solid var(--border); padding-bottom: 0.35rem; }
 .prose .post-list { list-style: none; padding: 0; }
