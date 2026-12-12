@@ -30,5 +30,5 @@ You can check out my substack for non-tech writing.
 - GitHub: [github.com/abhibyte](https://github.com/abhibyte)
 - Email: [abhinavramesh03@gmail.com](mailto:abhinavramesh03@gmail.com)
 - LinkedIn: [/in/abhinavramesh/](https://www.linkedin.com/in/abhinavramesh/)
-- Twitter: [@anonabhi](https://x.com/anonabhi)
+- Twitter: [@abhiaarr](https://x.com/abhiaarr)
 - Substack: [@anonabhi](https://substack.com/@anonabhi)
