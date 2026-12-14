@@ -4,7 +4,7 @@ layout: page.njk
 
 # About
 
-I'm a software engineer interested in infrastructure and inference.
+I'm a software engineer interested in infrastructure, inference, and systems.
 
 ## What I do currently
 I'm currently a Member of Technical Staff at [<u>8090.ai</u>](https://www.8090.ai/), a Series A startup founded by [<u>Chamath Palihapitiya</u>](https://en.wikipedia.org/wiki/Chamath_Palihapitiya). I'm currently working on infrastructure supporting sandboxed agentic testing capabilities on [<u>Software Factory</u>](https://tryfactory.8090.ai/).
