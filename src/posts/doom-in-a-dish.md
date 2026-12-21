@@ -1,5 +1,5 @@
 ---
-title: "Doom in a Dish: How Brain Cells Mastered a Classic Shooter"
+title: "How Brain Cells Mastered a Classic Shooter"
 date: 2026-03-07
 tag: artificial-intelligence
 ---
