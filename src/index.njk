@@ -1,0 +1,32 @@
+---
+layout: base.njk
+home: true
+description: "I'm a software engineer interested in inference and hardware."
+---
+<main class="site-wrap prose profile">
+  <section>
+    <h1>{{ site.name }}</h1>
+    <p>{{ description }} At <a href="https://www.8090.ai/">8090.ai</a>, I build sandboxes for AI agents to run tests in <a href="https://tryfactory.8090.ai/">Software Factory</a>.</p>
+  </section>
+
+  <section>
+    <h2 id="projects">Projects</h2>
+    <p><a href="https://github.com/AbhiByte/miniserve"><strong>Miniserve</strong></a> — A lightweight inference server.</p>
+  </section>
+
+  {% include "writing.njk" %}
+
+  <section>
+    <h2 id="education">Education</h2>
+    <p><strong>Mechatronics Engineering</strong><br>
+    <a href="https://uwaterloo.ca/">University of Waterloo</a> · 2021–2026</p>
+  </section>
+
+  <nav aria-label="Elsewhere">
+    <a href="mailto:abhinavramesh03@gmail.com">Email</a>
+    <a href="https://github.com/abhibyte">GitHub</a>
+    <a href="https://www.linkedin.com/in/abhinavramesh/">LinkedIn</a>
+    <a href="https://x.com/abhiaarr">Twitter</a>
+    <a href="https://substack.com/@anonabhi">Substack</a>
+  </nav>
+</main>

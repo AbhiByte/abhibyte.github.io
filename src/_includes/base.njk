@@ -7,24 +7,28 @@
   <title>{% if title %}{{ title }} — {% endif %}{{ site.name }}</title>
   <meta name="description" content="{{ description or site.description }}" />
   <link rel="icon" href="/favicon.svg" type="image/svg+xml" sizes="any" />
-  <link rel="stylesheet" href="/css/light.css?v=4" />
+  <link rel="stylesheet" href="/css/light.css?v=5" />
 </head>
 <body>
 
+{% if not home %}
 <header>
   <div class="site-wrap">
     <a href="/" class="logo">{{ site.name }}</a>
   </div>
 </header>
+{% endif %}
 
 {{ content | safe }}
 
+{% if not home %}
 <footer>
   <div class="site-wrap">
     <span>{{ site.name }}</span>
     <a href="https://github.com/{{ site.author }}">github</a>
   </div>
 </footer>
+{% endif %}
 
 </body>
 </html>
