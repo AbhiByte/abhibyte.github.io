@@ -8,18 +8,20 @@ tag: hardware
 
 # Halo
 
-We're building Halo to turn a language model's architecture into a chip that runs it. We've run inference on an FPGA, a chip we can reprogram as we iterate. Our first tapeout goal is to send a small, independently testable piece of that design to a foundry for fabrication.
+We're building Halo to generate custom silicon from a language model's architecture. We've already run inference on an FPGA and are working towards our first tapeout, starting with a small block we can validate independently in silicon.
 
-## From a model to a circuit
+## From model architecture to RTL
 
-Take one operation in Qwen3. To compute a projection, the model multiplies a vector by a matrix of weights. We get to decide how many multiplications happen in parallel. Doubling the number of multipliers only helps if we can feed them weights fast enough.
+Take a projection layer in Qwen3. At inference time, we're multiplying an activation vector by a weight matrix. How much of that computation we parallelize comes down in part to memory bandwidth. There's little point in doubling the number of multipliers if we can't keep them fed.
 
-Halo reads the model dimensions and generates Verilog that describes the circuit, including how it moves weights from memory and accumulates the products. We run the same inputs through a software model that uses the same integer arithmetic and rounding rules. That gives us an exact answer to check against as we change the hardware.
+Halo takes the model dimensions and generates Verilog for the datapath, weight movement and accumulation. We also maintain a bit-exact software reference with the same integer arithmetic and rounding behaviour, so we can verify changes to the RTL as we iterate on the architecture.
 
-## From the board to tapeout
+## From FPGA to tapeout
 
-On our FPGA board, an ARM processor picks the next token from the scores the accelerator computes. In one test, we checked 16 consecutive tokens and their scores against the software model. All 16 matched.
+On the FPGA, the accelerator computes the logits and the ARM processor handles token selection. In one of our runs, we compared 16 consecutive tokens and their logits against the software reference. All 16 matched exactly.
 
-For the first chip, we're starting with the multiply-accumulate circuit at the heart of that projection. We'll map the Verilog to logic gates, place them on the chip, and route the wires between them. Then we need to check that signals arrive on time, the layout follows the foundry's rules, and the circuit still gives us the same answers. Once those checks pass, we can send the layout out for fabrication.
+For our first tapeout, we're isolating the multiply-accumulate (MAC) block used in the projection layer and taking it through synthesis, floorplanning, placement and routing.
+
+From there, it's timing closure, physical verification and a final check against the software reference before we send the layout off for fabrication.
 
 [Back to projects](/#projects)
